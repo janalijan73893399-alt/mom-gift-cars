@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Gift Card</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+      max-width: 500px;
+      width: 100%;
+      overflow: hidden;
+      animation: fadeIn 0.8s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .card-header {
+      background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+      color: white;
+      padding: 40px 30px;
+      text-align: center;
+    }
+    .card-header h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .card-header p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+    .card-body {
+      padding: 30px;
+    }
+    .media-section {
+      margin-bottom: 25px;
+    }
+    .media-section h3 {
+      color: #333;
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+    img, video {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+    video {
+      background: #000;
+    }
+    .message {
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 12px;
+      border-left: 4px solid #f5576c;
+      margin-bottom: 20px;
+    }
+    .message p {
+      color: #555;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+    .footer {
+      text-align: center;
+      padding: 20px 30px;
+      background: #f8f9fa;
+      color: #666;
+      font-size: 14px;
+    }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 12px 30px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 15px;
+      transition: transform 0.2s;
+    }
+    .btn:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="card-header">
+      <h1>🎁  HAPPY  MOTHER DAY</h1>
+      <p>A special  DAY just for you</p>
+    </div>
+    
+    <div class="card-body">
+      <!-- Photo Section - Replace src with your image -->
+      <div class="media-section">
+        <h3>📸 Memories</h3>
+        <img src="heart image4.jpeg"        alt="Gift Photo">
+      </div>
+
+      <!-- Video Section - Replace src with your video -->
+      <div class="media-section">
+        <h3>🎬 Special Moment   click in your pic </h3>
+        <video controls poster="mother day pic 2.jpeg"> 
+          <source src="MOM .mp4"               type="video/mp4">
+          Your browser does not support the video tag.
+     
+        </video>
+      </div>
+
+      <!-- Message Section -->
+      <div class="message">
+        <p><strong>Dear MOM❤️❤️,</strong></p>
+        <p>A mother's love is like no other, it's a selfless bond that's unbreakable and pure 💖. She's the one who holds your hand through life's ups and downs, and her love and support give you the strength to chase your dreams. She's your best friend, your confidante, and your forever cheerleader 😊..</p>
+        <p style="margin-top: 15px;">With love ❤️</p>
+      </div>
+
+      <div style="text-align: center;">
+        <a href="#" class="btn"></a>
+      </div>
+    </div>
+
+    <div class="footer">
+      Made with ❤️ | 2026
+    </div>
+  </div>
+</body>
+</html>
